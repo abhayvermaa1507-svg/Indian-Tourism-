@@ -1,0 +1,15 @@
+{
+  "name": "Incredible India Tourism",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "next dev dev",
+    "build": "next build build"
+  },
+  "dependencies": {
+    "next": "latest"
+  },
+  "devDependencies": {
+    "webpack": "latest"
+  }
+}
